@@ -127,6 +127,7 @@ export class AuroBadge extends LitElement {
       onDark: {
         type: Boolean,
         reflect: true,
+        attribute: "ondark",
         deprecated: true
       },
 
