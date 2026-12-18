@@ -26,11 +26,14 @@ import tokensCss from "./styles/tokens.scss";
  * - **Rounded shapes**: Set `pill` or `label` for a badge with fully rounded ends.
  * - **Dismissible**: Set `target` to turn the badge into a button that removes it when clicked.
  *
- * @example
+ * **Example**
+ * ```html
  * <auro-badge variant="success">Nonstop</auro-badge>
+ * ```
+ *
  * @summary A small label that highlights a status, count, or tier, with color variants and an optional dismiss button.
  * @customElement auro-badge
- * @slot - The badge's content, such as short text, an `<auro-icon>`, or both. For a badge that shows only an icon, describe the icon with text in the icon's default slot.
+ * @slot - The badge's content, such as short text, an `<auro-icon>`, or both. For a badge that shows only an icon, describe the icon with text in the icon's default slot. {@category ui}
  * @cssprop --ds-auro-badge-border-color - Border color of the badge. Badges with `target` don't show a border.
  * @cssprop --ds-auro-badge-boxshadow-color - Color of the ring drawn around the dismiss button of a badge with `target` when it has keyboard focus. Transparent by default.
  * @cssprop --ds-auro-badge-container-color - Background color of the badge.
@@ -88,6 +91,7 @@ export class AuroBadge extends LitElement {
        * Sets the badge's colors for the background it sits on. Use `inverse` on dark backgrounds.
        * @type {'default' | 'inverse'}
        * @default 'default'
+       * @category ui
        */
       appearance: {
         type: String,
@@ -96,6 +100,7 @@ export class AuroBadge extends LitElement {
 
       /**
        * Shows the badge in a muted style. When `target` is set, also turns off the dismiss button, so it can't be clicked or reached with the keyboard.
+       * @category ui
        */
       disabled: {
         type: Boolean,
@@ -104,6 +109,7 @@ export class AuroBadge extends LitElement {
 
       /**
        * Shows the badge with fully rounded ends and smaller text.
+       * @category ui
        */
       label: {
         type: Boolean,
@@ -112,6 +118,7 @@ export class AuroBadge extends LitElement {
 
       /**
        * Shows the badge with fully rounded ends and less vertical padding.
+       * @category ui
        */
       pill: {
         type: Boolean,
@@ -123,6 +130,7 @@ export class AuroBadge extends LitElement {
        * Deprecated: Use `appearance="inverse"` instead.
        * Shows the badge in colors for dark backgrounds.
        * @deprecated Use `appearance="inverse"` instead.
+       * @category ui
        */
       onDark: {
         type: Boolean,
@@ -134,6 +142,7 @@ export class AuroBadge extends LitElement {
 
       /**
        * Adds default spacing to the left of badges.
+       * @category ui
        */
       space: {
         type: Boolean,
@@ -142,6 +151,7 @@ export class AuroBadge extends LitElement {
 
       /**
        * Turns the badge into a button with an x icon that removes the badge from the page when clicked. Screen readers announce the badge's text followed by "Dismiss".
+       * @category behavior
        */
       target: {
         type: Boolean,
@@ -166,6 +176,7 @@ export class AuroBadge extends LitElement {
       /**
        * Sets the badge's color to match what it shows. Use a status (`info`, `error`, `success`, or `warning`), a fare class (values starting with `fare-`), a loyalty, oneworld, or lounge tier (such as `gold`, `emerald`, or `lounge`), or an accent (`accent1`–`accent4`). Use `transparent` for a semi-transparent background, or `transparent-inverse` for one on dark backgrounds.
        * @type {'accent1' | 'accent2' | 'accent3' | 'accent4' | 'bronze' | 'cobalt' | 'copper' | 'gold' | 'nickel' | 'platinum' | 'silver' | 'titanium' | 'transparent' | 'transparent-inverse' | 'info' | 'error' | 'success' | 'warning' | 'emerald' | 'sapphire' | 'ruby' | 'lounge' | 'loungeplus' | 'fare-saver' | 'fare-economy' | 'fare-premium' | 'fare-business' | 'fare-first'}
+       * @category ui
        */
       variant: {
         type: String,
